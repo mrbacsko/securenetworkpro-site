@@ -24,6 +24,9 @@
   .brand span.pro{color:#c92a2a}
   nav a{color:var(--muted);text-decoration:none;margin-left:8px;font-size:15px;padding:7px 14px;border-radius:7px;display:inline-flex;flex-direction:column;align-items:center;transition:background .15s,color .15s}
   nav a::after{content:attr(data-label);font-weight:700;height:0;visibility:hidden;overflow:hidden}
+  nav a.cta{background:var(--accent);color:#fff;font-weight:600;margin-left:14px}
+  nav a.cta::after{content:none}
+  nav a.cta:hover{background:var(--accent-dark);color:#fff}
   nav a:hover,nav a:focus-visible{background:var(--accent-soft);color:var(--accent-dark);font-weight:700}
 
   /* Hero */
@@ -129,6 +132,7 @@
       <a href="#experience" data-label="Experience">Experience</a>
       <a href="#recommendations" data-label="Recommendations">Recommendations</a>
       <a href="#contact" data-label="Contact">Contact</a>
+      <a href="#contact" class="cta">Get in touch</a>
     </nav>
   </div>
 </header>
