@@ -126,13 +126,85 @@
     nav{display:none}
     .hero h1{font-size:32px}
   }
+
+  /* SecureNetworkPro personal branding */
+  header.top .wrap{justify-content:center}
+  .snp-branding{position:relative;overflow:hidden;text-align:center;background:#fff;border-bottom:1px solid var(--line);padding:44px 0 40px}
+  .snp-branding .wrap{position:relative;z-index:1}
+  .snp-logo{font:700 clamp(17px,5.4vw,43px)/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.035em;white-space:nowrap;color:var(--ink);background:none;border:0;padding:14px 0;cursor:pointer}
+  .snp-blue{color:#086bc2}.snp-red{color:#ca2029}
+  .snp-suffix{display:inline-flex;align-items:baseline;gap:0}
+  .snp-letter{display:inline-block;position:relative;width:.575em;text-align:left;perspective:200px}
+  .snp-face{display:inline-block;transform-origin:50% 50%;width:100%;text-align:left}
+  .snp-tail{display:inline-block;margin-left:-.035em}
+  .snp-pointer{position:absolute;width:24px;height:30px;left:65%;top:72%;z-index:5;pointer-events:none;opacity:0}
+  .snp-ring{position:absolute;left:65%;top:72%;width:18px;height:18px;margin:-9px;border:2px solid #ca2029;border-radius:50%;pointer-events:none;opacity:0}
+  .snp-branding h2{font-size:clamp(32px,7.3vw,62px);letter-spacing:-.045em;line-height:1.08;margin:18px 0 8px}
+  .snp-subtitle{color:#086bc2;font-size:clamp(16px,3.6vw,29px);font-weight:700;margin:18px 0}
+  .snp-copy{font-size:16px;line-height:1.7;max-width:660px;margin:20px auto;color:#46505d}
+  .snp-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:26px auto;max-width:750px}
+  .snp-tile{background:#fff;border:1px solid #e0e8f2;border-radius:12px;padding:16px 5px;box-shadow:0 6px 18px #1b528a0c;font-size:15px;line-height:1.4;font-weight:700}
+  .snp-tile svg{display:block;margin:0 auto 10px;width:32px;height:32px;stroke:#086bc2;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .snp-role{font-size:clamp(17px,3.6vw,28px);font-weight:700;margin-top:26px}
+  .snp-specialty{font-size:clamp(15px,3.1vw,23px);color:#086bc2;font-weight:600;margin-top:8px}
+  .snp-wave{position:absolute;bottom:0;left:0;width:100%;height:90px;pointer-events:none}
+  @media(max-width:860px){header.top .wrap{height:auto;min-height:60px;padding:8px 12px}header.top nav{display:flex;justify-content:center;flex-wrap:wrap;gap:4px}header.top nav a{font-size:12px;margin:0;padding:5px 7px}header.top nav a.cta{margin:0}}
+  @media(max-width:520px){.snp-branding .wrap{padding:0 12px}.snp-tile{font-size:11px}.snp-copy{font-size:14px}}
+  /* CSS-only automatic animation; JavaScript is optional. */
+  .snp-letter{width:.575em;animation:snp-width 7.9s infinite}
+  .snp-face{position:relative;display:inline-block;transform:none}
+  .snp-face .snp-b{position:absolute;left:0;top:0;opacity:0;animation:snp-b 7.9s infinite}
+  .snp-face .snp-p{display:inline-block;animation:snp-p 7.9s infinite}
+  .snp-tail{animation:snp-tail 7.9s infinite}
+  .snp-pointer{animation:snp-pointer 7.9s infinite}
+  .snp-ring{animation:snp-ring 7.9s infinite}
+  @keyframes snp-b{0%,17.72%{opacity:1;transform:rotateX(0deg)}24.05%{opacity:1;transform:rotateX(90deg)}24.06%,100%{opacity:0;transform:rotateX(90deg)}}
+  @keyframes snp-p{0%,24.05%{opacity:0;transform:rotateX(-90deg)}24.06%{opacity:1;transform:rotateX(-90deg)}30.38%,100%{opacity:1;transform:rotateX(0deg)}}
+  @keyframes snp-width{0%,17.72%{width:.575em}30.38%,100%{width:.63em}}
+  @keyframes snp-tail{0%,17.72%{margin-left:-.025em}30.38%,100%{margin-left:-.06em}}
+  @keyframes snp-pointer{0%,3.8%{opacity:0;transform:translate(65px,40px)}7%{opacity:1}14.56%{opacity:1;transform:translate(0,0)}17.47%{opacity:1;transform:scale(.78)}19.62%{opacity:1;transform:scale(1)}27.22%,100%{opacity:0;transform:translate(14px,14px)}}
+  @keyframes snp-ring{0%,17.08%{opacity:0;transform:scale(.3)}17.72%{opacity:1;transform:scale(.5)}23.42%,100%{opacity:0;transform:scale(2.3)}}
+  .snp-past{color:#919191;animation:snp-past 7.9s infinite}
+  @keyframes snp-past{0%,17.72%{color:#919191}30.38%,100%{color:#e8e8e8}}
+  .snp-restarting *{animation:none!important}
+  @media(prefers-reduced-motion:reduce){.snp-branding:not(.snp-play) .snp-past{color:#949ba5}}
+  @media(prefers-reduced-motion:reduce){.snp-branding:not(.snp-play) *{animation:none!important}.snp-branding:not(.snp-play) .snp-p{opacity:1;transform:none}.snp-branding:not(.snp-play) .snp-b{opacity:0}}
+
+
+
+  /* Responsive compact header after the introductory hero */
+  header.top .wrap{position:relative;justify-content:center;height:60px;gap:16px}
+  header.top .scroll-brand{display:none;white-space:nowrap;flex-shrink:0;font-size:17px;line-height:1.2}
+  header.top .scroll-brand span,.mobile-scroll-brand span{color:#086bc2}
+  header.top .scroll-brand .pro,.mobile-scroll-brand .pro{color:#ca2029}
+  header.top.is-scrolled .wrap{justify-content:space-between}
+  header.top.is-scrolled .scroll-brand{display:block;animation:header-brand-in .22s ease-out}
+  header.top nav{display:flex;align-items:center;white-space:nowrap}
+  header.top nav a{margin-left:2px;padding:7px 9px;font-size:14px}
+  header.top nav a.cta{margin-left:8px}
+  .mobile-scroll-brand{display:none}
+  section[id]{scroll-margin-top:72px}
+  @keyframes header-brand-in{from{opacity:0}to{opacity:1}}
+  @media(max-width:980px){
+    header.top{position:relative}
+    header.top .wrap,header.top.is-scrolled .wrap{height:auto;min-height:60px;padding:8px 12px;justify-content:center}
+    header.top.is-scrolled .scroll-brand{display:none}
+    header.top nav{display:flex;justify-content:center;flex-wrap:wrap;gap:4px;white-space:normal}
+    header.top nav a{font-size:12px;margin:0;padding:5px 7px}
+    header.top nav a.cta{margin:0}
+    .mobile-scroll-brand{position:fixed;top:0;left:0;right:0;z-index:11;height:60px;background:#fff;border-bottom:1px solid var(--line);padding:0 24px;align-items:center;color:var(--ink);text-decoration:none;font-weight:700;font-size:17px;white-space:nowrap}
+    .mobile-scroll-brand.is-scrolled{display:flex;animation:header-brand-in .22s ease-out}
+    .mobile-scroll-brand .wordmark{color:var(--ink)}
+  }
+  @media(prefers-reduced-motion:reduce){header.top.is-scrolled .scroll-brand,.mobile-scroll-brand.is-scrolled{animation:none}}
+
 </style>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#">Secure<span>Network</span><span class="pro">Pro</span></a>
+    <a class="brand scroll-brand" href="#" aria-label="SecureNetworkPro — back to top">Secure<span>Network</span><span class="pro">Pro</span></a>
     <nav>
       <a href="#about" data-label="About">About</a>
       <a href="#experience" data-label="Experience">Experience</a>
@@ -142,6 +214,25 @@
     </nav>
   </div>
 </header>
+<a class="mobile-scroll-brand" href="#" aria-label="SecureNetworkPro — back to top"><span class="wordmark">Secure<span>Network</span><span class="pro">Pro</span></span></a>
+
+
+<div class="snp-branding" aria-label="SecureNetworkPro personal branding">
+  <div class="wrap">
+    <button type="button" class="snp-logo" id="snp-replay" aria-label="SecureNetworkPro — replay logo animation">Secure<span class="snp-blue">Network</span><span class="snp-suffix snp-red"><span class="snp-letter" id="snp-letter"><span class="snp-face" id="snp-face"><span class="snp-b" aria-hidden="true">b</span><span class="snp-p" aria-hidden="true">P</span></span><span class="snp-ring" id="snp-ring"></span><svg class="snp-pointer" id="snp-pointer" viewBox="0 0 25 32" aria-hidden="true"><path d="M2 1 L2 25 L9 18 L15 30 L20 27 L14 16 L23 15 Z" stroke="#161d25" stroke-width="1.6" stroke-linejoin="round" fill="white"/></svg></span><span class="snp-tail" id="snp-tail">ro</span></span></button>
+    <h2><span class="snp-past">From Bro to</span> <span class="snp-red" style="position:relative">Pro.<svg viewBox="0 0 120 12" style="position:absolute;left:0;bottom:-9px;width:100%;height:10px" aria-hidden="true"><path d="M3 9 Q58 -4 117 5" stroke="#9ec9f8" stroke-width="6" fill="none" stroke-linecap="round"/></svg></span></h2>
+    <div class="snp-subtitle">Three decades in the making.</div>
+    <p class="snp-copy">Three decades of IT experience. An engineering background. A lifelong passion for technology.<br><br>From a college student with hands-on system administration experience to a Senior Systems and Network Engineer specializing in Microsoft 365.</p>
+    <div class="snp-tiles">
+      <div class="snp-tile"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 11 16 4 30 11 16 18Z M7 14v10q9 6 18 0V14 M29 12v12"/></svg>Engineering<br>Background</div>
+      <div class="snp-tile"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="23" rx="3"/><path d="M10 2v8M22 2v8M4 13h24M10 19h3m6 0h3m-12 5h3m6 0h3"/></svg>30+ Years<br>IT Experience</div>
+      <div class="snp-tile"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 25a6 6 0 0 1-1-12 9 9 0 0 1 17-1 6.5 6.5 0 0 1 0 13Z"/><path d="m12 19 3 3 6-7"/></svg>Microsoft 365<br>Expertise</div>
+    </div>
+    <div class="snp-role">Senior Systems &amp; Network Engineer</div>
+    <div class="snp-specialty">Microsoft 365 Specialist</div>
+  </div>
+  <svg class="snp-wave" viewBox="0 0 800 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 5Q170 100 450 100H0Z" fill="#0875db" opacity=".09"/><path d="M0 43Q210 100 530 100H0Z" fill="#0875db" opacity=".10"/><path d="M800 8Q650 95 330 100H800Z" fill="#ca2029" opacity=".07"/><path d="M800 46Q670 98 250 100H800Z" fill="#ca2029" opacity=".08"/></svg>
+</div>
 
 <div class="hero">
   <div class="wrap">
@@ -165,8 +256,9 @@
     <h2>At a glance</h2>
     <div class="intro">
       <p class="tagline">Decades of IT experience. An engineering background. An entrepreneurial mindset.</p>
-      <p>From an engineering start in Hungary to running my own IT business in Florida, then leading systems and network administration at UMS Banking and handling Microsoft 365 email and file migrations at Celero Commerce, I have built my career around solving complex technology and business challenges.</p>
-      <p>My expertise spans Microsoft 365, identity management, enterprise infrastructure, networking, cloud technologies, security, and email and file migration for acquired companies.</p>
+      <p>My journey in IT began in Hungary, where I worked as a system administrator for both my college dormitory and the college's Computer-Aided Design (CAD) lab while pursuing my engineering degree. That early passion for technology grew into a career spanning more than three decades.</p>
+    <p>From running my own IT business in Florida to leading systems and network administration at UMS Banking and managing Microsoft 365 email and file migrations for acquired companies at Celero Commerce, I have built my career around solving complex technology and business challenges.</p>
+      <p>Today, I am a Senior Systems and Network Engineer specializing in Microsoft 365. My expertise spans identity management, enterprise infrastructure, networking, cloud technologies, security, automation, and Microsoft 365 migrations.</p>
       <p class="motto">My philosophy is simple: technology should serve the business, not the other way around.</p>
     </div>
     <div class="stats">
@@ -318,6 +410,42 @@
     <span>Tampa Bay, Florida</span>
   </div>
 </footer>
+
+<script>
+(() => {
+  const logo = document.getElementById('snp-replay');
+  const section = logo.closest('.snp-branding');
+  logo.addEventListener('click', () => {
+    section.classList.add('snp-play','snp-restarting');
+    void section.offsetWidth;
+    section.classList.remove('snp-restarting');
+  });
+})();
+</script>
+
+<script>
+(() => {
+  const header = document.querySelector('header.top');
+  const mobile = document.querySelector('.mobile-scroll-brand');
+  const hero = document.querySelector('.hero');
+  if (!header || !mobile || !hero) return;
+  let pending = false;
+  function update() {
+    const pastHero = hero.getBoundingClientRect().bottom <= 60;
+    header.classList.toggle('is-scrolled', pastHero);
+    mobile.classList.toggle('is-scrolled', pastHero);
+    pending = false;
+  }
+  function schedule() {
+    if (!pending) { pending = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', schedule, {passive:true});
+  window.addEventListener('resize', schedule);
+  window.addEventListener('pageshow', schedule);
+  window.addEventListener('load', schedule);
+  update();
+})();
+</script>
 
 </body>
 </html>
