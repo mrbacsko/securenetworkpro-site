@@ -90,8 +90,17 @@
   .looking li:last-child{border-bottom:0}
   .looking li:before{content:"\2713";position:absolute;left:0;top:8px;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;font-size:13px;line-height:22px;text-align:center;font-weight:700}
 
-  .map{flex:1;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
-  .map iframe{display:block;width:100%;flex:1;min-height:260px;border:0}
+  .map{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+  .map iframe{display:block;width:100%;height:230px;border:0}
+  .facts{flex:1;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+  .facts h3{font-size:17px;color:var(--accent-dark)}
+  .fact{display:flex;gap:14px;align-items:flex-start}
+  .fact .ico{flex:0 0 38px;height:38px;border-radius:10px;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center}
+  .fact .ico svg{width:20px;height:20px}
+  .fact b{display:block;font-size:15px}
+  .fact span{display:block;font-size:14.5px;color:var(--muted)}
+  .fact a{font-weight:600;text-decoration:none}
+  .fact a:hover{text-decoration:underline}
   .maplabel{padding:10px 14px;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
   footer.bottom{border-top:1px solid var(--line);background:#fff;padding:26px 0;color:var(--muted);font-size:14px}
   footer.bottom .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
@@ -250,6 +259,26 @@
           <li>Remote, or hybrid in the Tampa Bay area</li>
           <li>A tenant to own as the Microsoft 365 Enterprise Administrator: keep it running, secure and documented</li>
         </ul>
+        </div>
+
+        <div class="facts">
+          <h3>Quick facts</h3>
+          <div class="fact">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <div><b>Response time</b><span>Within one business day</span></div>
+          </div>
+          <div class="fact">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/><circle cx="12" cy="12" r="9"/></svg></div>
+            <div><b>Languages</b><span>English (full professional), Hungarian (native)</span></div>
+          </div>
+          <div class="fact">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></div>
+            <div><b>Resume</b><span><a href="Norbert_Bacsko_Resume.pdf" download>PDF</a> &middot; <a href="Norbert_Bacsko_Resume.docx" download>Word</a></span></div>
+          </div>
+          <div class="fact">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.95c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4z"/></svg></div>
+            <div><b>LinkedIn</b><span><a href="https://www.linkedin.com/in/mrbacsko" target="_blank" rel="noopener">linkedin.com/in/mrbacsko</a>, with recommendations from colleagues and managers</span></div>
+          </div>
         </div>
         <div class="map">
           <iframe title="Tampa Bay area" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-82.95%2C27.62%2C-82.25%2C28.18&amp;layer=mapnik"></iframe>
