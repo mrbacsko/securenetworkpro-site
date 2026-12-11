@@ -76,7 +76,7 @@
 
   /* Contact */
   .contact{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
-  .formbox{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px}
+  .formbox{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;overflow:hidden}
   .formbox label{display:block;font-size:14px;font-weight:600;margin:12px 0 6px}
   .formbox input,.formbox textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:15px;background:#fbfcfd}
   .formbox textarea{min-height:120px;resize:vertical}
@@ -234,19 +234,11 @@
     <p class="sub">Hiring for a Microsoft 365, Entra ID or identity role? Send me a note and I'll get back to you within one business day.</p>
     <div class="contact">
       <div class="formbox">
-        <!-- JOTFORM: replace this whole form with the Jotform embed code -->
-        <form onsubmit="event.preventDefault();this.querySelector('.note').textContent='Preview only: the live form will be connected with Jotform.';">
-          <label for="n">Name</label>
-          <input id="n" type="text" required>
-          <label for="c">Company</label>
-          <input id="c" type="text">
-          <label for="e">Email</label>
-          <input id="e" type="email" required>
-          <label for="m">Message</label>
-          <textarea id="m" required></textarea>
-          <button type="submit">Send message</button>
-          <div class="note">Please include the role, the company and whether it's remote or hybrid.</div>
-        </form>
+        <!-- Jotform contact form "Contact Norbert Bacsko" (ID 263437793821062), standard JS embed.
+             Notification goes to contact@securenetworkpro.com; autoresponder deleted (2026-12-10).
+             Direct link: https://form.jotform.com/263437793821062 -->
+        <script type="text/javascript" src="https://form.jotform.com/jsform/263437793821062"></script>
+        <noscript><a href="https://form.jotform.com/263437793821062" target="_blank" rel="noopener">Open the contact form</a></noscript>
       </div>
       <div class="side">
         <div class="looking">
