@@ -75,7 +75,8 @@
   blockquote footer b{color:var(--ink)}
 
   /* Contact */
-  .contact{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:stretch}
+  .side{display:flex;flex-direction:column;gap:22px}
   .formbox{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;overflow:hidden}
   .formbox label{display:block;font-size:14px;font-weight:600;margin:12px 0 6px}
   .formbox input,.formbox textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:15px;background:#fbfcfd}
@@ -89,8 +90,8 @@
   .looking li:last-child{border-bottom:0}
   .looking li:before{content:"\2713";position:absolute;left:0;top:8px;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;font-size:13px;line-height:22px;text-align:center;font-weight:700}
 
-  .map{margin-top:22px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
-  .map iframe{display:block;width:100%;height:260px;border:0}
+  .map{flex:1;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+  .map iframe{display:block;width:100%;flex:1;min-height:260px;border:0}
   .maplabel{padding:10px 14px;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
   footer.bottom{border-top:1px solid var(--line);background:#fff;padding:26px 0;color:var(--muted);font-size:14px}
   footer.bottom .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
